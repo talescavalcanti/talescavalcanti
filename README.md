@@ -61,7 +61,7 @@ Foco em UX premium e em transformar ideias soltas em prompts de alta qualidade.
 
 <br>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=talescavalcanti&show_icons=true&hide_border=true&bg_color=0d0a14&title_color=9B6DD7&icon_color=9B6DD7&text_color=ffffff"/>
