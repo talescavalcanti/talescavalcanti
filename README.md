@@ -1,4 +1,4 @@
-<h1 align="center">Olá — me chamo <strong>Tales</strong> 👋</h1>
+<h1 align="center">Olá, me chamo <strong>Tales</strong> 👋</h1>
 
 <p align="center">
 <strong>Full Stack Developer + UI/UX Designer</strong> · Recife / Porto Digital 🇧🇷
