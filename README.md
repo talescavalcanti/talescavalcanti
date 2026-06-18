@@ -73,7 +73,7 @@ Foco em UX premium e em transformar ideias soltas em prompts de alta qualidade.
 <h2 align="center">🤝 Vamos nos conectar?</h2>
 
 <p align="center">
-<i>Se quiser trocar uma ideia sobre projetos, design, frontend ou tech em geral, fica à vontade!</i> 👋
+<i>Se quiser trocar uma ideia sobre projetos, design e frontend, fica à vontade!</i> 👋
 </p>
 
 <p align="center">
